@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+google-genai
+pymysql
+cryptography
+python-multipart
+requests
+jinja2
